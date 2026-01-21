@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spinner</title>
+    <style>
+        *
+        {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body
+        {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .box
+        {
+            height: 80px;
+            width: 80px;
+            border: 2px dotted red;
+            border-radius: 50%;
+            animation-name: spinner;
+            animation-duration: 1s;
+            animation-iteration-count: infinite;
+            border-top: 1px solid green;
+            animation-timing-function: linear;
+        }
+        h1
+        {
+            font-weight: 100;
+            color: red;
+            margin-bottom: 10px;
+            animation-name: fadeText;
+            animation-duration: 2s;
+            animation-iteration-count: infinite;
+            animation-timing-function: linear;
+        }
+        @keyframes spinner
+        {
+            from
+            {
+                transform:rotate(0deg);
+                /* border-right:1px solid green ;
+                border-bottom: 1px solid green; */
+            }
+            to
+            {
+                transform: rotate(360deg);
+                /* border-left: 1px solid green; */
+            }
+        }
+
+        @keyframes fadeText
+        {
+            0%
+            {
+                color: aliceblue;
+            }
+            33%
+            {
+                color: rgb(244, 133, 133);
+            }
+            66%
+            {
+                color: rgb(250, 93, 93);
+            }
+            100%
+            {
+                color: red;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Welcome</h1>
+    <div class="box"></div>
+</body>
+</html>
